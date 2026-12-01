@@ -1,0 +1,10 @@
+# T-DEPS fixture (pip). Fully pinned, transitive pins included. Never install.
+Django==3.2.0
+asgiref==3.3.4      # via Django
+pytz==2021.1        # via Django
+sqlparse==0.4.1     # via Django
+Jinja2==2.11.2
+MarkupSafe==1.1.1   # via Jinja2
+PyYAML==5.3.1
+urllib3==1.26.4
+six==1.16.0

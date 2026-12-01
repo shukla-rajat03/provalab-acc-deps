@@ -1,0 +1,13 @@
+{
+  "name": "tdeps-npm",
+  "version": "1.0.0",
+  "private": true,
+  "description": "T-DEPS fixture (npm). Pinned old versions on purpose. Never install.",
+  "dependencies": {
+    "axios": "0.21.0",
+    "lodash": "4.17.20",
+    "minimist": "1.2.5",
+    "request": "2.88.2",
+    "ms": "2.1.3"
+  }
+}
